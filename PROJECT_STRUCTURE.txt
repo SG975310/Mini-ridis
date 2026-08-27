@@ -1,0 +1,21 @@
+mini-redis/
+├── .dockerignore
+├── .gitignore
+├── .github/workflows/ci.yml
+├── Dockerfile
+├── README.md
+├── PROJECT_STRUCTURE.txt
+├── pom.xml
+├── benchmarks/basic_benchmark.py
+├── docs/architecture.md
+├── docs/design-decisions.md
+├── scripts/run.sh
+├── src/main/java/com/example/miniredis/RedisServer.java
+├── src/main/java/com/example/miniredis/ClientConnection.java
+├── src/main/java/com/example/miniredis/RespParser.java
+├── src/main/java/com/example/miniredis/RedisStore.java
+├── src/main/java/com/example/miniredis/CommandProcessor.java
+└── src/test/java/com/example/miniredis/
+    ├── RespParserTest.java
+    ├── RedisStoreTest.java
+    └── CommandProcessorTest.java
